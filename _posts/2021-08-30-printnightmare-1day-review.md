@@ -1,7 +1,7 @@
 ---
 title: "PrintNightmare (CVE-2021-34527) 1-day 리뷰"
 date: 2021-08-30 12:00:00 +0900
-categories: [Vulnerability Research, Windows]
+categories: [1-day Review, Windows]
 tags: [windows, 1-day, printnightmare, print-spooler, lpe, rce, cve-2021-34527, cve-2021-1675]
 description: "Windows Print Spooler의 AddPrinterDriverEx 권한 검사 우회로 SYSTEM 권한 DLL 로드까지 이어지는 PrintNightmare 취약점 분석"
 ---
